@@ -1,0 +1,14 @@
+﻿@model CoreMVC_App.Models.Birim //View’da (cshtml dosyasında) hangi C# sınıfı (model) üzerinden çalışacağımızı belirtmek.
+@{
+    ViewData["Title"] = "YeniBirim";
+    Layout = "~/Views/Shared/_TestLayout.cshtml";
+}
+<br />
+
+<form claas="form-group" method="post">
+
+    BİRİM ADI
+    @Html.TextBoxFor(x => x.BirimAd, new { @class = "form-control" })
+    <br />
+    <button class="btn btn-info">BİRİM Ekle</button>
+</form>
